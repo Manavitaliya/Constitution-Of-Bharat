@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Constitution of India | English Reader</title>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand-lockup"><div class="brand-mark">§</div><div><div class="eyebrow">THE REPUBLIC OF INDIA</div><h1>Constitution of India</h1><p>Explore the Constitution, one Article at a time</p></div></div>
+  <div class="top-actions"><span class="reader-tag"><span class="live-dot"></span> English Reader</span></div>
+</header>
+<div class="app">
+  <aside class="sidebar">
+    <div class="side-heading"><span>LIBRARY</span><span class="side-count" id="articleCount">— ARTICLES</span></div>
+    <label class="searchbox"><span>⌕</span><input id="globalSearch" type="search" placeholder="Search Articles, titles…" autocomplete="off"><kbd>⌘ K</kbd></label>
+    <div class="nav-group"><div class="group-title">GET STARTED</div><button class="nav-button active" id="preambleBtn"><span class="nav-icon">✦</span>Preamble</button></div>
+    <div class="nav-group"><div class="group-title">CONSTITUTIONAL PARTS</div><div id="parts"></div></div>
+    <div class="nav-group"><div class="group-title">ARTICLE INDEX <span class="muted-count" id="visibleCount"></span></div><div class="article-tools"><input id="articleSearch" type="search" placeholder="Find by number or keyword…"><div class="jump-row"><input id="articleJump" type="text" placeholder="Jump to Article (e.g. 21A)"><button id="jumpButton" class="button button-primary">Go</button></div></div><div id="articles" class="article-list"></div></div>
+    <div class="nav-group"><div class="group-title">APPENDICES</div><div id="schedules"></div></div>
+    <div class="sidebar-foot"><span class="foot-mark">§</span><span>Browse the constitutional text with focused, article-by-article reading.</span></div>
+  </aside>
+  <main class="reader">
+    <div class="reader-toolbar"><div class="crumbs" id="breadcrumbs">CONSTITUTION <span>/</span> PREAMBLE</div><div class="reader-controls"><button id="prevBtn" class="icon-button" title="Previous selection" disabled>←</button><button id="nextBtn" class="icon-button" title="Next selection" disabled>→</button></div></div>
+    <div class="text-shell" id="textShell" aria-live="polite">
+      <section class="welcome" id="welcome"><div class="welcome-kicker">THE FOUNDATIONAL DOCUMENT</div><h2>Read the Constitution.<br><em>Understand the framework.</em></h2><p>Select any Article from the index to open its complete text in a focused reading view.</p><div class="welcome-stats"><div><strong id="statArticles">—</strong><span>Article entries indexed</span></div><div><strong>22</strong><span>Constitutional Parts</span></div><div><strong>12</strong><span>Schedules</span></div></div><div class="welcome-tip"><span>↗</span><span><b>Quick tip</b> — Search for an Article number, such as 25 or 21A, or choose a Part from the sidebar.</span></div></section>
+      <article id="articleView" class="article-view" hidden>
+        <div class="article-hero"><div class="article-hero-top"><span class="part-pill" id="partPill">PART III</span><span class="status-pill" id="statusPill">CONSTITUTIONAL TEXT</span></div><div class="article-number-label">ARTICLE</div><h2 id="articleNumber">25</h2><h1 id="articleTitle">Freedom of conscience and free profession, practice and propagation of religion</h1><div class="article-submeta" id="articleMeta">PART III · FUNDAMENTAL RIGHTS</div></div>
+        <div class="article-actions"><div class="section-label"><span class="section-line"></span><span>CONSTITUTIONAL TEXT</span></div><div class="action-buttons"><button id="copyBtn" class="tool-button">▣ <span>Copy text</span></button><button id="bookmarkBtn" class="tool-button">☆ <span>Bookmark</span></button><button id="printBtn" class="tool-button">⎙ <span>Print</span></button></div></div>
+        <div class="article-stats" id="articleStats"></div>
+        <div class="legal-text-card"><div class="legal-text-heading"><span>Original provision</span><span class="original-dot"></span></div><div id="legalText" class="legal-text"></div></div>
+        <div class="article-bottom"><div><span class="bottom-label">NAVIGATION</span><div class="bottom-title">Continue reading</div></div><div class="bottom-nav"><button id="articlePrev" class="nav-arrow">← <span>Previous Article</span></button><button id="articleNext" class="nav-arrow"> <span>Next Article</span> →</button></div></div>
+      </article>
+      <article id="genericView" class="article-view generic-view" hidden><div class="article-hero"><div class="article-hero-top"><span class="part-pill" id="genericKicker">CONSTITUTION</span></div><div class="article-number-label">SELECTED SECTION</div><h2 id="genericTitle">Preamble</h2></div><div class="legal-text-card"><div class="legal-text-heading">Text</div><div id="genericText" class="legal-text"></div></div></article>
+    </div>
+    <div class="reader-foot"><span>CONSTITUTION OF INDIA</span><span id="pageLabel">Select an Article to begin reading</span></div>
+  </main>
+</div>
+<script src="data/constitution.js"></script><script src="assets/app.js"></script>
+</body></html>
