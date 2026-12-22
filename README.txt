@@ -14,23 +14,4 @@ A static, offline web reader for the Constitution of India, built with HTML, CSS
 
 ## Getting Started
 
-1. Clone the repository (replace the placeholders with your own):
-
-   ```bash
-   git clone https://github.com/<your-username>/<your-repo>.git
-   cd <your-repo>
-   ```
-
-2. Open `index.html` in a modern browser (Chrome, Edge, Firefox or Safari).
-
 If you downloaded a ZIP instead, extract it, open the `constitution_bilingual_reader` folder and double-click `index.html`.
-
-## Source and Accuracy
-
-The text was extracted from an English PDF whose cover identifies it as the Constitution of India as on 10 September 2026. Layout whitespace has been normalised for screen reading.
-
-This website is a reading aid, not an authoritative legal source. Automated extraction can introduce errors, particularly around PDF line wraps and footnotes. Consult the official publication for legal use.
-
-## Contributing
-
-Corrections to extracted text are welcome. Please open an issue or pull request citing the Article or Schedule and the matching passage in the source publication.
